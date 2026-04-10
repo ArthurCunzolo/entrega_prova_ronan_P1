@@ -1,0 +1,84 @@
+{% extends 'base.html' %}
+
+{% block titulo %}Início — Simulador de Custos de Viagem{% endblock %}
+
+{% block conteudo %}
+
+<!-- Hero / Jumbotron -->
+<div class="p-5 mb-4 bg-light rounded-3">
+    <h1 class="display-5 fw-bold">🏎 Simulador de Custos de Viagem</h1>
+    <p class="lead">O Simulador de Custos de Viagem veio para auxiliar no calculo sobre a quantidade de litros
+        necessários</p>
+    <br\>
+        <p>(LN = D / C), o custo total da viagem (CT = LN x P) e o custo por quilômetro rodado (CQ = CT / D)</p>
+        <a href="{{ url_for('calcular') }}" class="btn btn-primary btn-lg">➕ Calcular os custos da viagem</a>
+</div>
+
+<!-- Como é feito o cálculo -->
+<h2 class="mb-3">Como é feito o cálculo</h2>
+<div class="card mb-4">
+    <div class="card-body">
+        <div class="alert alert-primary text-center fs-4">
+            Quantidade de litros necessários (LN = D / C), o custo total da viagem (CT = LN x P) e o custo por
+            quilômetro rodado (CQ = CT / D)
+        </div>
+    </div>
+</div>
+
+<!-- Tabela de classificação da OMS -->
+<h2 class="mb-3">Tabela de Eficiencia do Veiculo</h2>
+<div class="table-responsive mb-4">
+    <table class="table table-bordered table-hover">
+        <thead class="table-primary">
+            <tr>
+                <th>Consumo</th>
+                <th>Classificação</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Menor que 8 Km/l</td>
+                <td>Beberrão</td>
+            </tr>
+            <tr>
+                <td>Até 15 Km/l</td>
+                <td>Padrão</td>
+            </tr>
+            <tr>
+                <td>Até 18 Km/l</td>
+                <td>Econômico</td>
+            </tr>
+            <tr>
+                <td>Acima de 18 Km/l</td>
+                <td>Super Econômico</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- Cards informativos -->
+<div class="row-g-4-mb-4">
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">📊 Por que monitorar?</h5>
+                <p class="card-text">
+                    Monitorar o consumo de seu veiculo pode facilitar sua viagem com estimatias de custos e
+                    investimentos
+                    nessessários para realizar o percurso desejado.
+                </p>
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">👨‍⚕️ Consulte um profissional</h5>
+                <p class="card-text">
+                    O calculo de consumo é apenas um indicador para que se atente a relação de desgastes mecanicos
+                    ou a
+                    necessidade de consultar uma
+                    oficina especializada para prestar manutenção no veiculo.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
